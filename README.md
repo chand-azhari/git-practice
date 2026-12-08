@@ -1,2 +1,1 @@
-#gti practice 
-welcome to my first git and github
+welcome to my first git and github repository
